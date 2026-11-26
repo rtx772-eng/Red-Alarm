@@ -71,7 +71,7 @@ Built as a Stage 6 project by a self-taught red teamer.
 ## Usage
 
 ```bash
-git clone https://github.com/0xredlog/RedAlarm
+git clone https://github.com/rtx772-eng/Red-Alarm
 cd RedAlarm
 python3 toolkit.py
 ```
